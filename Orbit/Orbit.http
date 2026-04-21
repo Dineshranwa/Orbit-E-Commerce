@@ -1,0 +1,6 @@
+@Orbit_HostAddress = http://localhost:5019
+
+GET {{Orbit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
